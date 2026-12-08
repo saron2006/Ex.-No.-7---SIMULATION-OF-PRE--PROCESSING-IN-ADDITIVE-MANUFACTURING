@@ -1,5 +1,5 @@
-# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+# Ex. No: 6.1  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+### DATE: 01/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -45,8 +45,19 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1046" height="581" alt="image" src="https://github.com/user-attachments/assets/e1c7c716-da04-4243-828d-0245cfbecef0" />
+
+<img width="1036" height="591" alt="image" src="https://github.com/user-attachments/assets/614866a2-8942-41bf-b1dc-91e33cc6dd59" />
+
+
+<img width="1037" height="542" alt="image" src="https://github.com/user-attachments/assets/ce08f9c2-9cc5-4d7d-abfd-2d513ff11fc3" />
+
+<img width="1047" height="492" alt="image" src="https://github.com/user-attachments/assets/cbc934bd-65e6-4ff7-96c5-d68e1517a017" />
+
+
+
+### Name: Saron Xavier A
+### Register Number: 212223230197
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
